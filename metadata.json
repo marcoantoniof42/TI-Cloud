@@ -1,0 +1,8 @@
+{
+  "name": "My Ti Cloud - Seu cofre de TI inteligente",
+  "description": "Plataforma profissional para armazenamento de instaladores e ferramentas de TI com integração ao Google Drive e assistência por IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
